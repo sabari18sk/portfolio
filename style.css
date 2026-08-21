@@ -288,7 +288,7 @@ img {
 
 .nav-links a:hover,
 .nav-links a.active {
-    color: #D98A5B;
+     color: #D98A5B;
 }
 
 .nav-links a:hover::after,
